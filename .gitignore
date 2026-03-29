@@ -1,0 +1,18 @@
+# =============================================
+# IMPORTANT: application.properties has real
+# DB credentials — never push to GitHub!
+# =============================================
+src/main/resources/application.properties
+
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
